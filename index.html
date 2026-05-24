@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barroco</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #2b0000;
+        color: white;
+        display: flex;
+        justify-content: center;
+    }
+
+    .app {
+        width: 100%;
+        max-width: 430px;
+        min-height: 100vh;
+        background: linear-gradient(180deg, #4b0000, #160000);
+        padding: 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card {
+        background: #fff;
+        color: #2b0000;
+        border-radius: 22px;
+        padding: 25px;
+        min-height: 520px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        display: none;
+        animation: fade 0.3s ease-in-out;
+    }
+
+    .card.active {
+        display: block;
+    }
+
+    @keyframes fade {
+        from { opacity: 0; transform: scale(0.96); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 30px;
+        color: #ffd6d6;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        color: #8b0000;
+        font-size: 27px;
+        margin-top: 0;
+    }
+
+    p, li {
+        font-size: 21px;
+        line-height: 1.5;
+    }
+
+    ul {
+        padding-left: 25px;
+    }
+
+    .nav {
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    button {
+        flex: 1;
+        padding: 16px;
+        border: none;
+        border-radius: 15px;
+        background: #8b0000;
+        color: white;
+        font-size: 19px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #b30000;
+    }
+
+    .contador {
+        text-align: center;
+        margin-top: 12px;
+        font-size: 18px;
+        color: #ffd6d6;
+    }
+
+    footer {
+        margin-top: auto;
+        text-align: center;
+        padding: 18px 5px 5px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #ffd6d6;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>📚 BARROCO</h1>
+
+    <div class="card active">
+        <h2>🎭 O que foi o Barroco?</h2>
+        <p>
+            O Barroco foi um movimento artístico, literário e cultural que marcou o século XVII.
+        </p>
+        <p>
+            Ele surgiu no final do Renascimento e ficou conhecido pelo exagero, pela emoção e pelos contrastes.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Características principais</h2>
+        <ul>
+            <li>Arte exagerada e rebuscada;</li>
+            <li>Valorização dos detalhes;</li>
+            <li>Contrastes fortes;</li>
+            <li>Religiosidade intensa;</li>
+            <li>Emoção e dramaticidade;</li>
+            <li>Linguagem complexa.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>⚔ Dualismo barroco</h2>
+        <p>
+            O Barroco mostra o conflito entre ideias opostas.
+        </p>
+        <ul>
+            <li>Céu × Terra</li>
+            <li>Fé × Razão</li>
+            <li>Espírito × Carne</li>
+            <li>Pecado × Perdão</li>
+            <li>Vida × Morte</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>⛪ Contexto histórico</h2>
+        <p>
+            O Barroco surgiu em um período de forte influência da Igreja Católica.
+        </p>
+        <p>
+            A Igreja usava a arte para emocionar, convencer e reforçar a fé cristã.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>✝ Contrarreforma</h2>
+        <p>
+            A Contrarreforma foi a reação da Igreja Católica contra o crescimento do Protestantismo.
+        </p>
+        <p>
+            Por isso, muitas obras barrocas apresentam temas religiosos, santos, igrejas e cenas bíblicas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>✍ Barroco literário</h2>
+        <p>
+            Na literatura, o Barroco trabalhou muito com jogos de palavras e jogos de ideias.
+        </p>
+        <p>
+            Os textos costumam ser intensos, reflexivos e cheios de conflitos interiores.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🧠 Cultismo</h2>
+        <p>
+            O cultismo é o jogo de palavras.
+        </p>
+        <ul>
+            <li>Linguagem enfeitada;</li>
+            <li>Uso de metáforas;</li>
+            <li>Frases elaboradas;</li>
+            <li>Preocupação com a forma.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>💡 Conceptismo</h2>
+        <p>
+            O conceptismo é o jogo de ideias.
+        </p>
+        <ul>
+            <li>Raciocínio lógico;</li>
+            <li>Argumentação;</li>
+            <li>Convencimento;</li>
+            <li>Reflexão moral e religiosa.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🇧🇷 Barroco no Brasil</h2>
+        <p>
+            O Barroco chegou ao Brasil por meio dos jesuítas, principalmente no período colonial.
+        </p>
+        <p>
+            Ele se destacou nas igrejas, esculturas, pinturas e também na literatura.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🏛 Barroco em Minas Gerais</h2>
+        <p>
+            Em Minas Gerais, o Barroco ganhou grande importância no século XVIII.
+        </p>
+        <p>
+            As igrejas eram ricamente decoradas, com muito ouro, imagens religiosas e detalhes ornamentais.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🎨 Aleijadinho</h2>
+        <p>
+            Aleijadinho foi um dos maiores nomes do Barroco brasileiro.
+        </p>
+        <p>
+            Ele se destacou como escultor e arquiteto, especialmente em obras religiosas em Minas Gerais.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>✍ Gregório de Matos</h2>
+        <p>
+            Gregório de Matos foi um dos principais autores do Barroco no Brasil.
+        </p>
+        <p>
+            Ficou conhecido como “Boca do Inferno” por suas críticas fortes à sociedade da época.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>📌 Temas do Barroco</h2>
+        <ul>
+            <li>Religiosidade;</li>
+            <li>Pecado;</li>
+            <li>Arrependimento;</li>
+            <li>Morte;</li>
+            <li>Passagem do tempo;</li>
+            <li>Conflito interior.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🎨 Arte barroca</h2>
+        <p>
+            A arte barroca buscava impressionar o observador.
+        </p>
+        <p>
+            Por isso, usava movimento, emoção, luz, sombra, curvas e muitos detalhes.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>✅ Ideia principal</h2>
+        <p>
+            O Barroco pode ser entendido como a arte do contraste e do exagero.
+        </p>
+        <p>
+            Ele mostra o ser humano dividido entre os prazeres da vida e a salvação da alma.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>📝 Para lembrar</h2>
+        <p>
+            Barroco = exagero + emoção + religiosidade + conflito.
+        </p>
+        <p>
+            É um estilo marcado pela tensão entre o mundo material e o mundo espiritual.
+        </p>
+    </div>
+
+    <div class="nav">
+        <button onclick="voltar()">⬅ Voltar</button>
+        <button onclick="proximo()">Próxima ➡</button>
+    </div>
+
+    <div class="contador" id="contador"></div>
+
+    <footer>
+        Aluno Gabriel Moreira
+    </footer>
+
+</div>
+
+<script>
+    let atual = 0;
+    const cards = document.querySelectorAll('.card');
+    const contador = document.getElementById('contador');
+
+    function mostrarCard() {
+        cards.forEach(card => card.classList.remove('active'));
+        cards[atual].classList.add('active');
+        contador.innerText = `Tela ${atual + 1} de ${cards.length}`;
+    }
+
+    function proximo() {
+        if (atual < cards.length - 1) {
+            atual++;
+            mostrarCard();
+        }
+    }
+
+    function voltar() {
+        if (atual > 0) {
+            atual--;
+            mostrarCard();
+        }
+    }
+
+    mostrarCard();
+</script>
+
+</body>
+</html>
